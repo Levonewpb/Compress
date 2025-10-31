@@ -1,0 +1,7 @@
+pyrogram
+ffmpeg
+tgcrypto
+requests
+nest-asyncio
+python-dotenv
+urllib3
